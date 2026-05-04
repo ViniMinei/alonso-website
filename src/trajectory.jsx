@@ -35,6 +35,30 @@ function Trajectory(){
                     Lorem, ipsum dolor sit amet consectetur adipisicing elit. Est quod vel maiores praesentium totam! Maiores cupiditate, incidunt modi hic quisquam molestiae amet vero. Ea, error non. Quia nam aut dolore?
                 </p>
             </div>
+            <div>
+                <h2>
+                    Contra o melhor do mundo
+                </h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam praesentium corrupti harum, qui similique cum facilis alias porro unde! Ipsam voluptate corporis voluptatem labore! Recusandae accusantium voluptatum ex obcaecati tempora?
+                </p>
+                <h2>
+                    Em busca do tri pela McLaren
+                </h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. In minus reprehenderit atque perferendis praesentium voluptatum distinctio quis vitae ipsum hic, quaerat, repudiandae voluptate tempora voluptatem quod quasi quia aliquam a!
+                </p>
+                <h2>
+                    De volta a Renault
+                </h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis esse est molestiae architecto, nihil ut quidem corrupti cupiditate magnam voluptatibus voluptatum neque distinctio eligendi laborum. Magni quod dolorem id neque!
+                </p>
+                <h1>
+                    
+                </h1>
+
+            </div>
         
 
         </>
